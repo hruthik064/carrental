@@ -1,0 +1,116 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            background-image: url(login1img.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            overflow: hidden;
+           
+    }
+
+
+        #login-container {
+            box-sizing: border-box;
+            box-shadow: 10px 10px 10px black;
+            padding: 20px;
+            border-radius: 1cm;
+            max-width: 30%;
+            max-height: 90%;
+            width: 100%;
+			-webkit-text-fill-color:red;
+        }
+        h2 {
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #1dec24;
+            text-align: left;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4caf50;
+            color: #fff;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #error-message {
+            color: red;
+        }
+        #signup-link {
+            margin-top: 10px;
+            color:red;
+            text-decoration: none;
+            display: block;
+        }
+</style>
+</head>
+<body background="agriculture.jpg" >
+        <div id="login-container">
+            <h1 style="color:black">SIGN UP</h1>
+                <form onsubmit="validateForm(); return false;">
+            <label for="firstname">FIRSTNAME:</label>
+            <input type="text" id="firstname" required>
+            <br>
+            <label for="lastname">LASTNAME:</label>
+            <input type="text" id="lastname" required>
+            <br>
+            <label for="mail">ENTER YOUR MAIL:</label>
+            <input type="text" id="mail" required>
+            <br>
+            <label for="mobilenumber">MOBILE NUMBER:</label>
+            <input type="text" id="mobilenumber" required>
+            <br>
+            <label for="password1">ENTER PASSWORD:</label>
+            <input type="password" id="password1" required>
+            <br>
+            <label for="password2">CONFIRM PASSWORD:</label>
+            <input type="password" id="password2" required>
+            <br>
+            <button type="submit">SUBMIT</button>
+        </form>
+    </div>
+    <script>
+        function validateForm() {
+            var firstname = document.getElementById("firstname").value;
+            var lastname = document.getElementById("lastname").value;
+            var mail = document.getElementById("mail").value;
+            var mobilenumber = document.getElementById("mobilenumber").value;
+            var password1 = document.getElementById("password1").value;
+            var password2 = document.getElementById("password2").value;
+
+            if (firstname !== "" && lastname !== "" && mail !== "" && mobilenumber !== "" && password1 !== "" && password2 !== "") {
+                if (password1 === password2) {
+                    alert("Registration Successful");
+                } else {
+                    alert("Passwords do not match");
+                }
+            } else {
+                alert("Please fill in all the fields");
+            }
+        }
+        </script>
+
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Website</title>
+    <link rel="stylesheet" href="style11.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="footerstyle.css">
+    <!-- Add the style for the animation -->
+    <style>
+        @keyframes slideInText {
+            0% {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .text h1 .animated-text {
+            display: inline-block;
+            animation: slideInText 1s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo"><img src="carlogo.png" alt=""></a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+        <ul class="navbar">
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="ride.html">RIDE</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="about2.html">ABOUT</a></li>
+            <li><a href="reviews1.html">REVIEWS</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+        <div class="header-btn">
+            <a href="lll.html" class="sign-up">SignUp/Login</a>
+        </div>
+    </header>
+    
+    <section class="home" id="home">
+        <div class="text">
+            <h1><span>Looking</span> to <br><span class="animated-text">rent a car</span></h1>
+            <p>"Book your rental car today and<br>start your adventure!"</p>
+            <div class="app-stores">
+                <img src="img14.png" alt="">
+                <img src="img15.png" alt="">
+            </div>
+        </div>
+        <div class="form-container">
+            <form action="">
+                <div class="input-box">
+                    <span>Location</span>
+                    <input type="search" name="" id="" placeholder="Search places">
+                </div>
+                <div class="input-box">
+                    <span>Pick-up Date</span>
+                    <input type="date" name="" id="">
+                </div>
+                <div class="input-box">
+                    <span>Return Date</span>
+                    <input type="date" name="" id="">
+                </div>
+                <input type="submit" name="" id="" class="btn">
+            </form>
+        </div>
+    </section>
+
+    <script src="homejs.js"></script>
+    <!-- Footer section remains unchanged -->
+    <footer>
+    </footer>
+</body>
+</html>

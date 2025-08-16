@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            background-image: url(login2img.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            overflow: hidden;
+            margin: 0;
+            height: 100vh;
+        }
+
+        .login-container {
+            box-sizing: border-box;
+            box-shadow: 10px 10px 10px black;
+            padding: 20px;
+            border-radius: 1cm;
+            max-width: 25%;
+            width: 100%;
+            -webkit-text-fill-color: #FF3030; /* Bright Red */
+            animation: slideInLeft 1s ease-in-out;
+            margin-left: 5%; /* Adjust the margin as needed */
+        }
+
+        .signup-container {
+            box-sizing: border-box;
+            box-shadow: 10px 10px 10px black;
+            padding: 20px;
+            border-radius: 1cm;
+            max-width: 30%;
+            width: 100%;
+            -webkit-text-fill-color: #FF6347; /* Tomato */
+            display: none;
+            animation: slideInRight 1s ease-in-out;
+        }
+
+        h1 {
+            color: #000080; /* Navy Blue */
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #32CD32; /* Lime Green */
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+            border: 1px solid #00CED1; /* Dark Turquoise */
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #008000; /* Green */
+            color: #FFF;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color:  #fe5b3d; /* Sea Green */
+        }
+
+        @keyframes slideInLeft {
+            from {
+                transform: translateX(-100%);
+            }
+            to {
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                transform: translateX(100%);
+            }
+            to {
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+<body background="agriculture.jpg">
+    <div class="login-container">
+        <h1 style="color: #fe5b3d">Login</h1>
+        <form onsubmit="validateLoginForm(); return false;">
+            <label for="username">Username:</label>
+            <input type="text" id="username" required>
+            <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" required>
+            <br>
+            <button type="submit">Login</button>
+        </form>
+        <p style="color: #32CD32;">Don't have an account? <a style="text-decoration: none; color:#FF31E1;" href="#" onclick="showSignup()">Click here</a>.</p>
+    </div>
+
+    <div class="signup-container">
+        <h1 style="color:#000080">SIGN UP</h1>
+        <form onsubmit="validateSignupForm(); return false;">
+            <label for="firstname">FIRSTNAME:</label>
+            <input type="text" id="firstname" required>
+            <br>
+            <label for="lastname">LASTNAME:</label>
+            <input type="text" id="lastname" required>
+            <br>
+            <label for="mail">ENTER YOUR MAIL:</label>
+            <input type="text" id="mail" required>
+            <br>
+            <label for="mobilenumber">MOBILE NUMBER:</label>
+            <input type="text" id="mobilenumber" required>
+            <br>
+            <label for="password1">ENTER PASSWORD:</label>
+            <input type="password" id="password1" required>
+            <br>
+            <label for="password2">CONFIRM PASSWORD:</label>
+            <input type="password" id="password2" required>
+            <br>
+            <button type="submit">SUBMIT</button>
+        </form>
+    </div>
+
+    <script>
+        function validateLoginForm() {
+            // Validation logic for login form
+            // Replace this with your actual validation code
+        }
+
+        function validateSignupForm() {
+            // Validation logic for signup form
+            // Replace this with your actual validation code
+        }
+
+        function showSignup() {
+            document.querySelector('.login-container').style.display = 'none';
+            document.querySelector('.signup-container').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

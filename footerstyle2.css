@@ -1,0 +1,21 @@
+/* Your existing CSS styles remain unchanged */
+
+.footer-col .links li a {
+  text-decoration: none;
+  color: #bfbfbf;
+  display: flex;
+  align-items: center;
+}
+
+.footer-col .links li a i {
+  margin-right: 5px;
+}
+
+.footer-col .icons i {
+  color: #afb6c7;
+  font-size: 1.5rem;
+}
+
+.footer-col .icons i:hover  {
+  color: #fff;
+}

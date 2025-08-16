@@ -1,0 +1,180 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap");
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    scroll-padding-top: 2rem;
+    scroll-behavior: smooth;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+:root{
+    --main-color: #fe5b3d;
+    --second-color: #ffac38;
+    --text-color: #444;
+    --gradient:linear-gradient(#fe5b3d, #ffac38);
+}
+html::-webkit-scrollbar{
+    width: 0.5rem;
+}
+html::-webkit-scrollbar-track{
+    background: transparent;
+}
+html::-webkit-scrollbar-thumb{
+    background: var(--main-color);
+    border-radius: 5rem;
+}
+section{
+    padding: 50px 100px;
+}
+header{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background:#eeeff1;
+    padding: 15px 100px;
+}
+.logo img{
+    width: 100px;
+    height: 50px;
+}
+.navbar{
+    display: flex;
+}
+.navbar a{
+    font-size: 1rem;
+    padding: 10px 20px;
+    color: var(--text-color);
+    font-weight: 500;
+}
+.navbar a::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background: var(--gradient);
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    transition: 0.5s;
+}
+.navbar a:hover::after{
+    width: 100%;
+}
+#menu-icon{
+    font-size:24px;
+    cursor: pointer;
+    z-index: 10001;
+    display: none;
+}
+.header{
+    background-image:url(home\ bg\ images.jpeg) ;
+}
+.header-btn a{
+    padding: 10px 20px;
+    color:var(--text-color);
+    font-weight: 500;
+}
+.header-btn .sign-up {
+    background: #474fa0;
+    color: #fff;
+    border-radius: 0.5rem;
+}
+.header-btn .sign-up:hover{
+    background: var(--main-color);
+}
+body {
+    font-family: sans-serif;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    overflow: hidden; /* Clear float */
+}
+
+header {
+    background-color:rgb(220, 220, 220);
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+    background: url(contactbg.jpg) center/cover;
+}
+
+.contact-info,
+.contact-form {
+    float: left;
+    width: 40%;
+    margin-bottom: 20px;
+}
+
+img {
+    display: block;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+span {
+    font-weight: bold;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff; /* Changed color */
+    color: #fff;
+}
+
+.social-media {
+    float: center;
+    width: 20%;
+}
+
+.social-media img {
+    width: 50px; /* Adjust image size as needed */
+    height: auto;
+    margin-bottom: 10px;
+}

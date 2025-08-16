@@ -1,0 +1,104 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            background-image: url(login2img.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            overflow: hidden;
+           
+    }
+
+
+        #login-container {
+            box-sizing: border-box;
+            box-shadow: 10px 10px 10px black;
+            padding: 20px;
+            border-radius: 1cm;
+            max-width: 25%;
+            max-height: 70%;
+            width: 100%;
+            -webkit-text-fill-color:rgb(192, 5, 5);
+        }
+        h2 {
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #1dec24;
+            text-align: left;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4caf50;
+            color: #fff;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #error-message {
+            color: red;
+        }
+        #signup-link {
+            margin-top: 10px;
+            color:red;
+            text-decoration: none;
+            display: block;
+        }
+</style>
+</head>
+<body background="agriculture.jpg" >
+        <div id="login-container">
+            <h1 style="color:#573b8a">Login</h1>
+            <form onsubmit="validateForm(); return false;">
+                <label for="username">Username:</label>
+                <input type="text" id="username" required>
+                <br>
+                <label for="password">Password:</label>
+                <input type="password" id="password" required>
+                <br>
+                <button type="submit">Login</button>
+            </form>
+            <p style="color: #1dec24;">Don't have an account? <a style="text-decoration: none; color:rgb(255, 47, 231);" href="login1.html">Click here</a>.</p>
+        </div>
+        <script>
+            function validateForm() {
+                var username = document.getElementById("username").value;
+                var password = document.getElementById("password").value;
+                var validUsername = "Hruthik";
+                var validPassword = "1234";
+   
+                if (username === validUsername && password === validPassword) {
+                   
+                    alert("Login successful!");
+              
+                   
+                }
+                else {
+                   
+                    document.getElementById("error-message").innerText = "Invalid username or password";
+                }
+            }
+        </script>
+
+
+</body>
+</html>
